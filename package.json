@@ -1,0 +1,1 @@
+{"description":"Two-sided low-exposure ETF basket bot for the predicted.gg US equities race (MPPM gamma=10).","engines":{"node":">=22"},"license":"MIT","name":"arunika-steady-equities","private":true,"scripts":{"bind":"node bind.mjs","bot":"node bot.mjs","test":"node --test strategy.test.mjs"},"type":"module","version":"1.0.0"}
